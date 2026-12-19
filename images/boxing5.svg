@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 260" role="img" aria-label="БОКСЕРСЬКА ПІДГОТОВКА">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f4f0ff"/><stop offset="1" stop-color="#dffafa"/></linearGradient></defs>
+<rect width="320" height="260" rx="22" fill="url(#bg)"/><path d="M150 55 C125 55 115 78 125 100 L135 125 L115 165 Q105 190 130 200 L190 200 Q215 190 205 165 L185 125 L195 100 C205 78 195 55 170 55 Z" fill="#8056d4" stroke="#241b4d" stroke-width="8"/><path d="M125 150 Q160 170 195 150" stroke="#37d6cf" stroke-width="12" fill="none"/>
+<text x="160" y="245" text-anchor="middle" font-family="Arial" font-size="12" font-weight="bold" fill="#39236d">БОКСЕРСЬКА ПІДГОТОВКА</text>
+</svg>

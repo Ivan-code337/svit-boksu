@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 260" role="img" aria-label="БОКСЕРСЬКИЙ ПОЄДИНОК">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f4f0ff"/><stop offset="1" stop-color="#dffafa"/></linearGradient></defs>
+<rect width="320" height="260" rx="22" fill="url(#bg)"/><path d="M45 65 H275 V220 H45 Z" fill="none" stroke="#37d6cf" stroke-width="8"/><path d="M45 105 H275 M45 175 H275" stroke="#8056d4" stroke-width="5"/><circle cx="125" cy="105" r="22" fill="#8056d4"/><path d="M125 130 L105 185 L145 185 Z" fill="#5936a8"/><circle cx="210" cy="105" r="22" fill="#37bdb7"/><path d="M210 130 L190 185 L230 185 Z" fill="#218c91"/>
+<text x="160" y="245" text-anchor="middle" font-family="Arial" font-size="12" font-weight="bold" fill="#39236d">БОКСЕРСЬКИЙ ПОЄДИНОК</text>
+</svg>

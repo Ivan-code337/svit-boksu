@@ -1,0 +1,70 @@
+ПРАКТИЧНА РОБОТА НА WINDOWS 10 — ПОКРОКОВО
+
+1. Розпакуй svit_boksu_praktychna.zip у зручне місце, наприклад на Робочий стіл.
+2. Встанови Git for Windows з офіційного сайту https://git-scm.com/download/win. Під час встановлення можна залишити стандартні параметри.
+3. Відкрий Git Bash у папці svit_boksu_praktychna: у Провіднику відкрий папку, натисни правою кнопкою миші на вільному місці й вибери Git Bash Here.
+4. Перевір Git:
+   git --version
+5. Налаштуй ім’я та email (підстав свої дані):
+   git config --global user.name "Твоє ім’я"
+   git config --global user.email "твій_email"
+   git config --global init.defaultBranch main
+6. Перевір, чи є SSH-ключ:
+   ls -la ~/.ssh
+   Якщо бачиш id_ed25519 та id_ed25519.pub, переходь до кроку 8.
+7. Якщо ключа немає, створи його:
+   ssh-keygen -t ed25519 -C "твій_email"
+   На запит про місце збереження натисни Enter. Passphrase можна задати або залишити порожнім.
+8. Запусти агент і додай ключ:
+   eval "$(ssh-agent -s)"
+   ssh-add ~/.ssh/id_ed25519
+9. Скопіюй публічний ключ:
+   clip < ~/.ssh/id_ed25519.pub
+   Важливо: копіюй і додавай лише файл .pub. Приватний id_ed25519 нікому не надсилай.
+10. На github.com увійди в акаунт → аватар → Settings → SSH and GPG keys → New SSH key.
+    Title: наприклад Windows-10-PC
+    Key type: Authentication Key
+    Key: встав скопійований ключ → Add SSH key.
+11. Перевір підключення в Git Bash:
+    ssh -T git@github.com
+    При першому запиті введи yes. Успішне повідомлення містить: You've successfully authenticated.
+12. На GitHub натисни + → New repository.
+    Repository name: svit-boksu
+    Visibility: Public
+    README, .gitignore та license не додавай. Натисни Create repository.
+13. Повернись у Git Bash, відкритий у папці сайту, і виконай:
+    git init
+    git add .
+    git status
+    git commit -m "Перша версія сайту"
+    git branch -M main
+    git remote add origin git@github.com:ТВІЙ_ЛОГІН/svit-boksu.git
+    git push -u origin main
+    Заміни ТВІЙ_ЛОГІН на свій справжній логін GitHub.
+14. На GitHub відкрий репозиторій → Settings → Pages.
+    У Build and deployment:
+    Source: Deploy from a branch
+    Branch: main
+    Folder: /(root)
+    Натисни Save.
+15. Зачекай кілька хвилин. На сторінці Pages з’явиться Your site is live at...
+    Адреса матиме вигляд:
+    https://ТВІЙ_ЛОГІН.github.io/svit-boksu/
+16. Відкрий сайт і перевір усі пункти меню, картинки та стилі.
+17. Зроби два скриншоти:
+    - результат команди ssh -T git@github.com у Git Bash;
+    - Settings → Pages з написом Your site is live at...
+18. Для здачі надішли викладачу:
+    - посилання на сайт;
+    - посилання на репозиторій;
+    - два скриншоти;
+    - файл Звіт.txt із заповненими власними даними.
+
+ЯК ОНОВЛЮВАТИ САЙТ ПІЗНІШЕ
+Після редагування файлів у папці проєкту виконай:
+git add .
+git commit -m "Оновлення сайту"
+git push
+
+ВАЖЛИВО
+GitHub Pages публікує файли з репозиторію, але не створює акаунт і не налаштовує SSH автоматично. Кроки з GitHub потрібно виконати у своєму акаунті. Не вставляй приватний SSH-ключ у GitHub або в звіт.

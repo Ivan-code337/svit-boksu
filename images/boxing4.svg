@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 260" role="img" aria-label="ЧЕМПІОНСЬКИЙ ПОЯС">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f4f0ff"/><stop offset="1" stop-color="#dffafa"/></linearGradient></defs>
+<rect width="320" height="260" rx="22" fill="url(#bg)"/><path d="M75 95 Q160 55 245 95 L225 190 Q160 225 95 190 Z" fill="#e6b943" stroke="#5936a8" stroke-width="9"/><path d="M130 95 L160 75 L190 95 L180 150 L160 170 L140 150 Z" fill="#8056d4" stroke="#fff1b8" stroke-width="6"/><circle cx="160" cy="120" r="15" fill="#37d6cf"/>
+<text x="160" y="245" text-anchor="middle" font-family="Arial" font-size="12" font-weight="bold" fill="#39236d">ЧЕМПІОНСЬКИЙ ПОЯС</text>
+</svg>

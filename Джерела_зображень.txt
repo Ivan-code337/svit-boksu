@@ -1,0 +1,16 @@
+ФОТОГРАФІЇ ДЛЯ САЙТУ «СВІТ БОКСУ»
+
+Фотографії завантажуються з Unsplash через прямі посилання. Для показу фотографій потрібне підключення до Інтернету.
+
+1. Victor Marques — боксерське тренування: https://unsplash.com/photos/a-man-in-a-boxing-ring-J-hY05bznes
+2. Eser GOAT — тренування в рингу: https://unsplash.com/photos/a-couple-of-men-standing-in-a-boxing-ring-QPd3g4xFfGc
+3. Боксер у рукавичках: https://unsplash.com/photos/man-in-blue-and-red-jersey-shirt-holding-white-and-red-boxing-gloves-PUb6-qHJqPs
+4. Боксер у рингу: https://unsplash.com/photos/two-men-in-a-boxing-ring-with-gloves-on-EUGUoTRgW7g
+
+Примітка: зображення показуються із серверів Unsplash, тому вони не зберігаються всередині папки images. Оригінальні SVG-ілюстрації залишені в папці images як локальні резервні матеріали.
+
+
+ФОТО ВІДОМИХ БОКСЕРІВ
+5. Олександр Усик — фото SBC Summit: https://sbcevents.com/sbc-summit/speakers/ (зображення: https://storage.sbcevents.com/assets/2025/09/Oleksandr-Usyk.png)
+6. Василь Ломаченко — фото Top Rank: https://toprank.com/fighters/vasiliy-lomachenko (зображення: https://api.toprank.com/storage/uploads/262/conversions/Vasiliy-Lomachenko_0034---Edited-thumb.webp)
+Примітка: фото боксерів завантажуються з сайтів джерел; для їх відображення потрібен інтернет. Перевір умови використання зображень, якщо сайт буде опубліковано не лише як навчальну роботу.
